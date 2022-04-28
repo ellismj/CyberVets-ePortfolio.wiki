@@ -1,5 +1,6 @@
 # Welcome to my ePortfolio wiki! 
-## This will serve as my journal documenting the past, present, and planned future of my cybersecurity journey.
+### Summary
+This will serve as my journal documenting the past, present, and planned future of my cybersecurity journey.
 
 I am an active-duty Marine transitioning out of the military in the Fall of 2022 and moving into cybersecurity. I have served as an all-source analyst and have eight total years of analytical experience consisting of academic and multidiscipline, military intelligence. My goal is to bring my experience conducting analysis and my drive to learn and apply that to the cyber domain, utilizing all the tools and skills I can pick up along the way.
 
