@@ -36,7 +36,7 @@ Demonstrated aptitude as a Security Operations Center (SOC) analyst by solving c
 
 **George Mason University | Illicit Finance and Trade-Based Money Laundering Executive Program | November 2020**
 
-**The Citadel| BS, Business Administration, Focus in Financial Analysis | May 2016**
+**The Citadel | BS, Business Administration, Focus in Financial Analysis | May 2016**
 
 ## Training
 **Defense Intelligence Agency**
