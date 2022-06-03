@@ -1,5 +1,5 @@
 ## Summary
-Client-focused analyst with practical experience in network analysis, threat hunting, malware, digital forensics, and providing briefings to military and government agency leaders. Seeking to leverage analytic background and technical skills in a role as a cybersecurity analyst. 
+Client-focused analyst with practical experience in network analysis, malware, digital forensics, and providing briefings to military and government agency leaders. Seeking to leverage analytic background and technical skills in a role as a cybersecurity analyst. 
 
 ## Experience
 **Centers for Medicare & Medicaid Services | CyberVet Intern | March 2022 to Present**
@@ -31,7 +31,7 @@ Completed approximately 30 weeks of training including Recruit Basic Training, M
 ## Education
 **Level Effect | Cyber Defense Analyst Bootcamp | May 2022 to Present**
 
-Demonstrated aptitude as a Security Operations Center (SOC) analyst by solving cyber-attack and defense scenarios in a virtual enterprise network.  
+Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solving cyber-attack and defense scenarios in a virtual enterprise network.  
 * Administered, analyzed, detected, and triaged an array of computers and networks, gaining practical and applicable cyber defense knowledge and experience with digital forensics.
 
 **George Mason University | Illicit Finance and Trade-Based Money Laundering Executive Program | November 2020**
