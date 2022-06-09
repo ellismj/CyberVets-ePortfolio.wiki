@@ -4,10 +4,11 @@ Client-focused analyst with practical experience in network analysis, malware, d
 ## Experience
 **Centers for Medicare & Medicaid Services | CyberVet Intern | March 2022 to Present**
 
-Improved proficiency with networking and analysis tools, Linux and Windows security, identifying vulnerabilities, penetration testing, and threat mitigation through hands-on exercise as well as learning policy and compliance management and effectively communicating threat status to senior leadership.
-* Achieved top 1% of nearly 3,500 participants on the ESCALATE Talent Screening Program.
-* Completed Host Forensics provided by Cyber Fire Foundry 2022-1.
-* Trained in Risk Management Framework and Federal Governance, Risk, and Compliance.
+Improve proficiency with networking and analysis tools, Linux and Windows security, identifying vulnerabilities, penetration testing, and threat mitigation through hands-on exercise as well as learn policy and compliance management and effectively communicating threat status to senior leadership.
+* Receive hands-on training on Networking, Linux, and Windows Enterprise vulnerabilities.
+* Practice mapping cyber threat intelligence reports to the MITRE ATT&CK Framework.
+* Review CMS security controls aligned to the NIST Risk Management Framework and provide a detailed report to senior leadership on the CMS FISMA Controls Tracking System.
+
 
 **United States Marine Corps | All-Source Intelligence Analyst | August 2020 to March 2022**
 
@@ -29,10 +30,14 @@ Completed approximately 30 weeks of training including Recruit Basic Training, M
 * Led and mentored a squad of 10 Marine students, achieving a 100% pass rate for the squad.
 
 ## Education
-**Level Effect | Cyber Defense Analyst Bootcamp | May 2022 to Present**
+**Level Effect, LLC | Cyber Defense Analyst Bootcamp | May 2022 to Present**
 
-Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solving cyber-attack and defense scenarios in a virtual enterprise network.  
-* Administered, analyzed, detected, and triaged an array of computers and networks, gaining practical and applicable cyber defense knowledge and experience with digital forensics.
+Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solving cyber-attack and defense scenarios in a virtual enterprise network. Administered, analyzed, detected, and triaged an array of computers and networks, gaining practical and applicable cyber defense knowledge and experience.
+* Conduct network traffic capture analysis and identify endpoint vulnerabilities with Wireshark.
+* Triage compromised Windows and Linux endpoints, produce reports detailing process events, persistence mechanisms, and network activity, and brief findings to instructors and leadership.
+* Perform log aggregation and analysis with tools including ELK, Zeek, Snort, and Wireshark.
+* Map threat actor data from MISP and FireEye intelligence reports to the MITRE ATT&CK Framework and prepare solutions to prevent attacks based on recognized patterns.
+* Gain familiarity with and perform various adversary tactics, techniques, and procedures and practice maintaining persistence, lateral movement, and using the Covenant C2 framework. 
 
 **George Mason University | Illicit Finance and Trade-Based Money Laundering Executive Program | November 2020**
 
@@ -40,11 +45,15 @@ Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solv
 
 ## Training
 **Defense Intelligence Agency**
+
+Completed 120+ hours of training covering structured analytic techniques, research, and producing reports to the Intelligence Community’s Analytic Tradecraft Standards (ICD 203).
 * Professional Analyst Career Education | December 2020
 * Advanced Critical Thinking | October 2020
 * Critical Thinking and Structured Analysis | October 2020
 
 **Joint Targeting School**
+
+Completed 280+ hours of training on the Joint Targeting Cycle including target development and prioritization, weaponeering, collateral damage estimation, and combat assessment.
 * Joint Intermediate Target Development | June 2021
 * Collateral Damage Estimation | August 2019
 * Joint Staff Course | July 2019
@@ -52,6 +61,8 @@ Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solv
 * Joint Targeting Applications | June 2019 
 
 **United States Marine Corps**
+
+Extensive training in the Intelligence Cycle, conducting Open-Source Intelligence (OSINT) planning at the tactical, operational, and strategic levels, and briefing senior leadership on threats.
 * Expeditionary Open Source Intelligence | January 2019
 * Marine Air/Ground Task Force Intelligence School | July 2018
 * Marine Combat Training | March 2018
