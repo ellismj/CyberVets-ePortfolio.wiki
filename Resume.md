@@ -12,7 +12,7 @@ Improve proficiency with networking and analysis tools, Linux and Windows securi
 
 **United States Marine Corps | All-Source Intelligence Analyst | August 2020 to March 2022**
 
-Provide inter-agency, all-source intelligence products in support of the Counter-Transnational Criminal Organizations (C-TCO) mission and deploy in support of Humanitarian Assistance and Disaster Relief events in Latin America and the Caribbean.
+Provided inter-agency, all-source intelligence products in support of the Counter-Transnational Criminal Organizations (C-TCO) mission and deploy in support of Humanitarian Assistance and Disaster Relief events in Latin America and the Caribbean.
 * Developed approximately 50 intelligence products supporting 20 key leader engagements and conferences, increasing coordination between inter-agency and partner nation clients.
 * Organized and migrated approximately 1000 files across multiple, classified networks, enabling continued access to information across the command and intelligence community.
 * Coordinated 30 airborne intelligence, surveillance, and reconnaissance missions during hurricane relief efforts, facilitating delivery of 568,400 pounds of humanitarian cargo.
@@ -36,7 +36,7 @@ Demonstrated aptitude in a Security Operations Center (SOC) analyst role by solv
 * Conduct network traffic capture analysis and identify endpoint vulnerabilities with Wireshark.
 * Triage compromised Windows and Linux endpoints, produce reports detailing process events, persistence mechanisms, and network activity, and brief findings to instructors and leadership.
 * Perform log aggregation and analysis with tools including ELK, Zeek, Snort, and Wireshark.
-* Map threat actor data from MISP and FireEye intelligence reports to the MITRE ATT&CK Framework and prepare solutions to prevent attacks based on recognized patterns.
+* Map threat actor data from MISP and FireEye intelligence reports to MITRE ATT&CK, and implement mitigations to reduce attack surface based on recognized indicators or behaviors.
 * Gain familiarity with and perform various adversary tactics, techniques, and procedures and practice maintaining persistence, lateral movement, and using the Covenant C2 framework. 
 
 **George Mason University | Illicit Finance and Trade-Based Money Laundering Executive Program | November 2020**
